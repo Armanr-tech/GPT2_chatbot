@@ -7,7 +7,7 @@ model = AutoModelForCausalLM.from_pretrained(model_name)
 
 tokenizer.pad_token = tokenizer.eos_token
 
-chat_history = """The following is a conversation with a helpful and friendly AI assistant.
+chat_history = """This is a conversation with a helpful and friendly AI assistant.
 
 User: Hello, who are you?
 AI: I am an AI assistant. How can I help you today?
